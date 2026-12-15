@@ -1,0 +1,21 @@
+# ---------- API ----------
+fastapi==0.165.0              # API banane ke liye
+uvicorn[standard]==0.55.0     # FastAPI app chalane wala server
+gunicorn==27.0.1              # production mein kai workers (Docker/Linux mein)
+pydantic==2.14.4              # request/response validation
+pydantic-settings==2.16.3     # .env se settings padhna (config.py)
+python-dotenv==1.2.4          # .env file load karna
+
+# ---------- Database ----------
+SQLAlchemy==2.1.9             # ORM: Python se DB tables
+psycopg2-binary==2.9.13       # PostgreSQL driver (Day 5, Docker mein)
+
+# ---------- LLM ----------
+google-genai==3.6.1           # Gemini ka official SDK
+
+# ---------- HTTP calls ----------
+httpx==0.29.0                 # API call karna + FastAPI TestClient
+
+# ---------- Testing ----------
+pytest==9.2.0                 # tests chalana
+pytest-asyncio==1.5.0         # async functions ke tests
