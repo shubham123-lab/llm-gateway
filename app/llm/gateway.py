@@ -34,13 +34,14 @@ class Gateway:
         self.log_repo.add(app_name, prompt, response.model,
                           response.input_tokens, response.output_tokens, from_cache, cost)    
 
-    def ask(self, prompt, app_name="unknown"):
+    def ask(self, prompt, app_name="unknown", use_cache=True):
         # 1. Cache check
-        cached = self.cache.get(prompt)
-        if cached is not None:
-            logger.info("Cache hit")
-            self._log(app_name, prompt, cached, True, 0.0)
-            return GatewayResult(cached.text, cached.model, 0.0, True)
+        if use_cache:
+            cached = self.cache.get(prompt)
+            if cached is not None:
+                logger.info("Cache hit")
+                self._log(app_name, prompt, cached, True, 0.0)
+                return GatewayResult(cached.text, cached.model, 0.0, True)
 
         # 2. Pehla model, phir fallback
         try:
@@ -57,7 +58,8 @@ class Gateway:
         cost = calculate_cost(response.input_tokens, response.output_tokens)
         logger.info("Jawab mila: model=%s cost=%s", response.model, cost)
         self._log(app_name, prompt, response, False, cost)
-        self.cache.set(prompt, response)
+        if use_cache:
+            self.cache.set(prompt, response)
         return GatewayResult(response.text, response.model, cost, False)
 
     async def ask_many(self, prompts, app_name="unknown", max_concurrency=3):

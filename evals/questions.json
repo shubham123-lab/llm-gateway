@@ -1,0 +1,22 @@
+[
+  {"id": 1,  "question": "What is 2 + 2? Answer in one word.", "expected": ["4", "four"]},
+  {"id": 2,  "question": "What is 15 multiplied by 3? Answer with only the number.", "expected": ["45"]},
+  {"id": 3,  "question": "What is the square root of 81? Answer with only the number.", "expected": ["9", "nine"]},
+  {"id": 4,  "question": "How many days are there in a leap year? Answer with only the number.", "expected": ["366"]},
+  {"id": 5,  "question": "What is the capital of France? Answer in one word.", "expected": ["paris"]},
+  {"id": 6,  "question": "What is the capital of Japan? Answer in one word.", "expected": ["tokyo"]},
+  {"id": 7,  "question": "What is the capital of Australia? Answer in one word.", "expected": ["canberra"]},
+  {"id": 8,  "question": "Which planet is known as the Red Planet? Answer in one word.", "expected": ["mars"]},
+  {"id": 9,  "question": "What is the chemical symbol for water? Answer only the formula.", "expected": ["h2o"]},
+  {"id": 10, "question": "What gas do plants take in from the air for photosynthesis? Answer briefly.", "expected": ["carbon dioxide", "co2"]},
+  {"id": 11, "question": "At what temperature in Celsius does water boil at sea level? Answer with only the number.", "expected": ["100"]},
+  {"id": 12, "question": "How many continents are there on Earth? Answer with only the number.", "expected": ["7", "seven"]},
+  {"id": 13, "question": "Which is the largest ocean on Earth? Answer briefly.", "expected": ["pacific"]},
+  {"id": 14, "question": "In which year did India become independent? Answer with only the year.", "expected": ["1947"]},
+  {"id": 15, "question": "Who wrote the play Romeo and Juliet? Answer with only the name.", "expected": ["shakespeare"]},
+  {"id": 16, "question": "Who developed the theory of relativity? Answer with only the name.", "expected": ["einstein"]},
+  {"id": 17, "question": "Which programming language uses the keyword 'def' to define a function? Answer in one word.", "expected": ["python"]},
+  {"id": 18, "question": "What does HTTP status code 404 mean? Answer in two words.", "expected": ["not found"]},
+  {"id": 19, "question": "What does SQL stand for? Answer briefly.", "expected": ["structured query language"]},
+  {"id": 20, "question": "How many bits are there in one byte? Answer with only the number.", "expected": ["8", "eight"]}
+]

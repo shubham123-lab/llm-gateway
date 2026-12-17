@@ -49,3 +49,12 @@ def test_gateway_logs_to_db(tmp_path):
     assert stats[1]["app_name"] == "support-bot"
     assert stats[1]["total_requests"] == 2
     assert stats[1]["cache_hits"] == 1
+
+def test_ask_without_cache_skips_cache():
+    cache = Cache()
+    gw = Gateway(FakeProvider(), FakeProvider(), cache, retry_delay=0)
+    first = gw.ask("refund kab milega", use_cache=False)
+    second = gw.ask("refund kab milega", use_cache=False)
+    assert first.from_cache is False
+    assert second.from_cache is False
+    assert cache.get("refund kab milega") is None 
