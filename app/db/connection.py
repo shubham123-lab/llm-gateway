@@ -18,3 +18,4 @@ class Database:
         with self.engine.begin() as conn:
             conn.execute(text(load_sql("request_logs/create.sql")))
             conn.execute(text(load_sql("cache/create.sql")))
+            conn.execute(text(load_sql("eval_runs/create.sql")))
