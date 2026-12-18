@@ -1,0 +1,9 @@
+myenv/
+.env
+.git/
+__pycache__/
+.pytest_cache/
+*.db
+*_try.py
+*_demo.py
+.DS_Store
